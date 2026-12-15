@@ -17,7 +17,7 @@ This project uses SQL to query and summarize the data, then Python to load the e
 
 ## Dashboard Preview
 
-![Olist E-Commerce Dashboard](Visualizations/olist_dashboard.png)
+![Olist E-Commerce Dashboard](Visualizations/olist_analytics_dashboard.png)
 
 The dashboard includes:
 - Total orders
